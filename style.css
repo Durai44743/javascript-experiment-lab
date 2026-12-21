@@ -1,0 +1,213 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #263b80, #4776c8);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* Main Container */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    margin-bottom: 18px;
+    color: #263b80;
+    font-size: 21px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #d4d9e3;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+form input {
+    flex: 1;
+    min-width: 180px;
+}
+
+input:focus {
+    border-color: #4776c8;
+    box-shadow: 0 0 0 2px rgba(71, 118, 200, 0.12);
+}
+
+/* Buttons */
+button {
+    background: #3159a5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #203d7c;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Summary Cards */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #4776c8;
+}
+
+.card h3 {
+    font-size: 15px;
+    color: #68758a;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #263b80;
+}
+
+/* Student Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #e5e9f0;
+}
+
+th {
+    background: #edf2fc;
+    color: #263b80;
+}
+
+tr:hover {
+    background: #f7f9fd;
+}
+
+/* File Handling */
+.file-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+.file-section h2 {
+    width: 100%;
+}
+
+.file-section input {
+    max-width: 260px;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #d94343;
+    padding: 8px 13px;
+}
+
+.delete-btn:hover {
+    background: #a92d2d;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form input {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+    }
+
+    main {
+        padding: 0 10px;
+    }
+
+    section {
+        padding: 16px;
+    }
+}
